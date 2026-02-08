@@ -1,0 +1,19 @@
+.navv{
+    width: 180px;
+}
+li{
+    list-style: none;
+}
+.i{
+    object-fit: cover;
+    position: absolute;
+    bottom: 120px;
+    left: 80px;
+}
+.bar{
+    position: relative;}
+.nb{
+    position: absolute;
+    top: 0px;
+    background-color: rgba(22, 66, 156, 0.452);
+}
