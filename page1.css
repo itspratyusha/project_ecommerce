@@ -4,16 +4,61 @@
 li{
     list-style: none;
 }
-.i{
-    object-fit: cover;
-    position: absolute;
-    bottom: 120px;
-    left: 80px;
-}
+
 .bar{
     position: relative;}
 .nb{
     position: absolute;
     top: 0px;
     background-color: rgba(22, 66, 156, 0.452);
+}
+.i{
+    object-fit: cover;
+    position: absolute;
+    bottom: 220px;
+    left: 220px;
+    color: white;
+}
+.btn{
+background-color: rgba(255, 255, 255, 0);
+border: 1px solid white;
+border-radius: 0px;
+color: white;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+
+}
+.btn1:hover{
+    background-color: black;
+    color:white;
+
+}
+.hi{
+    height: 500px;
+ filter: brightness(40%);
+   
+}
+.p{
+     position: relative;
+    
+      
+}
+
+
+.pos{
+position: absolute;
+bottom: 20px;
+margin-left: 50px;
+color: white;
+}
+.bgcol{
+    background-color: #E7F6FF;
+}
+.m{
+    margin-bottom: 10px solid blue;
+}
+.im2{
+    width: 260px;
 }
