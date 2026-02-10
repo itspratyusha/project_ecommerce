@@ -6,7 +6,8 @@ li{
 }
 
 .bar{
-    position: relative;}
+    position: relative;
+}
 .nb{
     position: absolute;
     top: 0px;
@@ -40,11 +41,6 @@ color: white;
  filter: brightness(40%);
    
 }
-.p{
-     position: relative;
-    
-      
-}
 
 
 .pos{
@@ -56,9 +52,56 @@ color: white;
 .bgcol{
     background-color: #E7F6FF;
 }
-.m{
-    margin-bottom: 10px solid blue;
+.line{
+    border-bottom: 2px solid blue;
+    width: 90px;
+    margin: 0 auto;
 }
 .im2{
     width: 260px;
 }
+/* .para3{
+    position: absolute;
+    bottom: 120px;
+    margin-left: 80px;
+    color: white;
+
+    
+} */
+
+.im4{
+    height: 500px;
+    object-fit: cover;
+    position: sticky;
+}
+.marg{
+    margin: 0 80px;
+}
+
+.a{
+     position: fixed;
+  width: 500px;
+
+}
+.parallax1 {
+  height: 100vh;
+  background-image: url("https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2019/12/home-new-bg-free-img.jpg");
+  background-attachment: fixed;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.parallax {
+  height: 100vh;
+  background-image: url("https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2019/12/banner-03.jpg");
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.content {
+  padding: 30px;
+}
+
